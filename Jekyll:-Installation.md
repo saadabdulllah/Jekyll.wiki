@@ -6,7 +6,7 @@ You can install the command line tools directly from Terminal.
 
 First we need to do apple developer tool xcode.
 
-`xcode-select --install`
+`$ xcode-select --install`
 
 # Installing Jekyll in Terminal
 
@@ -16,10 +16,10 @@ First we need to install the programming language Jekyll is written in: Ruby.
 
 Using brew we can install the most recent version of Ruby.
 
-`brew install ruby`
+`$ brew install ruby`
 
 ### 2. Installing Jekyll with gem
 
 Next up we need to install Jekyll using Ruby’s package manager, gem:
 
-`gem install jekyll`
+`$ gem install jekyll`
