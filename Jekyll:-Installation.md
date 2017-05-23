@@ -29,3 +29,7 @@ Next up we need to install Jekyll using Ruby’s package manager, gem:
 `which gem`
 
 It should show: usr/local/bin/gem
+
+### To see the jeykll is installed 
+
+`jeykll -v`
