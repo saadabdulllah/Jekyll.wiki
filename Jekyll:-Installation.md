@@ -32,4 +32,4 @@ It should show: usr/local/bin/gem
 
 ### To see the jeykll is installed 
 
-`jeykll -v`
+`jekyll -v`
