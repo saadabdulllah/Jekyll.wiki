@@ -23,3 +23,9 @@ Using brew we can install the most recent version of Ruby.
 Next up we need to install Jekyll using Ruby’s package manager, gem:
 
 `$ gem install jekyll`
+
+### To check ruby is installed
+
+`which gem`
+
+It should show: usr/local/bin/gem
